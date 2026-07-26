@@ -9,7 +9,7 @@ full-time: Python, SQL, machine learning, and an ECBA® in business analysis.
 Now I build models for the problems I used to live with.
 **I lived the delays on the factory floor. Now I see them coming.**
 
-🌐 **[senasayginsenyuz.com](https://senasayginsenyuz.github.io)** · ✉️ sena@senasayginsenyuz.com · 💼 [LinkedIn](https://www.linkedin.com/in/senasayginsenyuz)
+🌐 **[senasayginsenyuz.com](https://senasayginsenyuz.github.io)** · 💼 [LinkedIn](https://www.linkedin.com/in/senasayginsenyuz)
 
 ---
 
