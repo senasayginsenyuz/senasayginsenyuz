@@ -20,6 +20,7 @@ Working at the intersection of three disciplines: **AI · industrial engineering
 | Project | What it shows |
 |---|---|
 | **[supply-chain-late-delivery-ml](https://github.com/senasayginsenyuz/supply-chain-late-delivery-ml)** | End-to-end ML on 180,519 orders: data-leakage detection (53 → 25 features), F1 0.39 → 0.71 with tuned XGBoost (~0% overfit), threshold analysis framed as a *business* decision, and a data-ceiling experiment that says which data to collect next. |
+| **[document-control-agent](https://github.com/senasayginsenyuz/document-control-agent)** | An agentic n8n workflow (33 nodes) that takes over document control for a construction inbox: Gemini classifies each mail by urgency and document type, attachments are archived to Drive, and an LLM agent with memory answers questions by querying Notion **as a tool** — driven from a Telegram command interface. |
 | **[car-price-linear-regression](https://github.com/senasayginsenyuz/car-price-linear-regression)** | Linear regression built from scratch — cost function, gradients and gradient descent written by hand in NumPy. No library shortcut; the point is showing what's inside the model. |
 | **[MoveWise_Patika_FMSS](https://github.com/senasayginsenyuz/MoveWise_Patika_FMSS)** | Business-analysis case study, ECBA® approach — problem framing, stakeholders, requirements, acceptance criteria. |
 | **[kitapyurdu_scraper](https://github.com/senasayginsenyuz/kitapyurdu_scraper)** | Web scraping and analysis with Python and BeautifulSoup — parsing, deduplication, error handling. |
@@ -28,7 +29,6 @@ Working at the intersection of three disciplines: **AI · industrial engineering
 ### Currently building
 
 - 🏭 **Production scheduling optimization** — OR-Tools / MILP · target Q4 2026
-- 🤖 **LLM assistant for operations documents** — RAG over specs & supplier mail · target Q1 2027
 
 ### Toolbox
 
